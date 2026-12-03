@@ -4,6 +4,15 @@
 > sales pipelines, broadcasts, and no-code automations. Fork it, brand
 > it, host it.
 
+## OpenWhats — engenharia deste fork
+
+As instruções para evoluir este fork com Claude estão em
+[docs/openwhats/README.md](docs/openwhats/README.md). O pacote inclui a
+revisão dos requisitos, o estado real do código e o plano de adoção de
+Evolution e MariaDB/ORM. A aplicação atual continua baseada em Next.js,
+Supabase/PostgreSQL e Meta Cloud API direta; a documentação distingue
+esses recursos dos objetivos ainda pendentes do OpenWhats.
+
 <p align="center">
   <a href="https://www.hostinger.com/web-apps-hosting?REFERRALCODE=WACRMHOST">
     <img src="./.github/assets/hostinger-deploy.png" alt="Ship your Node.js app in one click — Deploy to Hostinger" width="900">

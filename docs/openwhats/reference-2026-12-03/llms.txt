@@ -1,0 +1,38 @@
+> **Referência arquivada — 03/12/2026.** Este conteúdo registra o pacote separado OpenWhats, que ainda não continha uma aplicação. O estado atual do `wacrm` está em [BASELINE.md](../BASELINE.md). Não executar o bootstrap desta referência neste repositório. Para implementar, seguir [CLAUDE_CONTEXT.md](../CLAUDE_CONTEXT.md).
+
+# OpenWhats
+
+> Engenharia revisada de CRM WhatsApp oficial. Aplicação ainda não implementada. Caixa única por empresa; chat por canal; funis independentes; Cloud API e Coexistence condicionada; MariaDB/TypeORM.
+
+## Entradas e estado
+- [Instruções de engenharia](AGENTS.reference.md)
+- [Claude Code](CLAUDE.reference.md)
+- [Prompt inicial](PROMPT.md)
+- [Como iniciar e instalar](docs/GETTING_STARTED.md)
+- [Estado real](docs/STATUS.md)
+- [Revisão técnica](docs/REVIEW.md)
+- [Matriz de escopo](docs/FEATURE_MATRIX.md)
+- [Roadmap](docs/ROADMAP.md)
+
+## Produto e contratos
+- [Produto e UX](docs/PRODUCT.md)
+- [Arquitetura](docs/ARCHITECTURE.md)
+- [Modelo de dados canônico](docs/DATA_MODEL.md)
+- [API interna proposta](docs/API.md)
+- [Integração](docs/INTEGRATION.md)
+- [Contrato canônico do provedor](docs/PROVIDER_CONTRACT.md)
+- [Conector Meta](docs/META_CONNECTOR.md)
+- [Business no aparelho e Coexistence](docs/COEXISTENCE.md)
+- [Gestão de templates](docs/TEMPLATES.md)
+- [Respostas prontas](docs/QUICK_REPLIES.md)
+- [Multimídia](docs/MEDIA.md)
+- [CRM, estágios e históricos](docs/HISTORY_AND_CRM.md)
+
+## Verificação e operação
+- [Aceite funcional](docs/ACCEPTANCE.md)
+- [Testes](docs/TESTING.md)
+- [Segurança](docs/SECURITY.md)
+- [Implantação](docs/DEPLOYMENT.md)
+- [Fontes oficiais](docs/SOURCES.md)
+- [ADR Evolution](docs/adr/0001-provider.md)
+- [ADR gestão Meta](docs/adr/0002-meta-management.md)

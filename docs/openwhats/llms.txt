@@ -1,0 +1,32 @@
+# OpenWhats — contexto ativo no afixar/wacrm
+
+Comece por estes arquivos. A aplicação já existe; não execute bootstrap.
+
+- README.md — navegação e abertura do projeto.
+- BASELINE.md — arquitetura e evidências do código atual.
+- CLAUDE_CONTEXT.md — instruções ativas para o Claude.
+- ADOPTION_PLAN.md — transição planejada para o objetivo OpenWhats.
+- PROMPT.md — primeira tarefa A0.
+- STATUS.md — resultados, limites e próximo incremento.
+
+# Referências de requisitos
+
+Os paths abaixo são relativos a este índice. O diretório de referência
+contém uma proposta anterior para projeto novo. Seus comandos e estados
+não substituem o contexto ativo; leia o aviso no início de cada documento.
+
+- reference-2026-12-03/ARCHIVE_INDEX.md — proveniência e neutralização.
+- reference-2026-12-03/docs/FEATURE_MATRIX.md — recursos e rastreabilidade.
+- reference-2026-12-03/docs/PRODUCT.md — produto, caixa, canais e funis.
+- reference-2026-12-03/docs/META_CONNECTOR.md — conexão oficial e onboarding.
+- reference-2026-12-03/docs/PROVIDER_CONTRACT.md — contrato Meta/Evolution.
+- reference-2026-12-03/docs/COEXISTENCE.md — app Business, echoes e importação.
+- reference-2026-12-03/docs/TEMPLATES.md — gestão e envio de modelos oficiais.
+- reference-2026-12-03/docs/QUICK_REPLIES.md — mensagens predefinidas internas.
+- reference-2026-12-03/docs/MEDIA.md — mídia, voz, armazenamento e limites.
+- reference-2026-12-03/docs/HISTORY_AND_CRM.md — etapas e históricos.
+- reference-2026-12-03/docs/DATA_MODEL.md — modelo proposto, sujeito à migração.
+- reference-2026-12-03/docs/INTEGRATION.md — eventos, envios e políticas.
+- reference-2026-12-03/docs/SECURITY.md — isolamento e autorização.
+- reference-2026-12-03/docs/ACCEPTANCE.md — 40 cenários ainda pendentes.
+- reference-2026-12-03/docs/SOURCES.md — fontes externas e data da pesquisa.
